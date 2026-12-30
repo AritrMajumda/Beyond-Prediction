@@ -5,7 +5,7 @@
 Aritra Majumdar and Deblina Chowdhury  
 Heritage Institute of Technology, Kolkata, India
 
-[Related SSRN working paper · 7490299](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7490299)
+[Related SSRN preprint paper · 7490299](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7490299)
 
 ## Research question
 
